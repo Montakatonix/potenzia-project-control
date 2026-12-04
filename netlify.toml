@@ -1,0 +1,10 @@
+# netlify.toml
+# Netlify detecta Next.js y añade su runtime automáticamente.
+# Aquí solo se fija la versión de Node y el comando de construcción.
+
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
